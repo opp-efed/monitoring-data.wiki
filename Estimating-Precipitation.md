@@ -8,6 +8,13 @@ The precipitation estimation tool (opp-efed/monitoring-data/precip) overlays the
 * Numpy and Pandas packages for Python
 * ArcGIS 10 or higher
 
+## Input Data
+
+* **Watershed Navigators** - P:\GIS_Data\opp-efed\national-data\HydroFiles
+* **Weather Files** - P:\GIS_Data\opp-efed\WeatherFiles
+* **Weather Grid** - P:\GIS_Data\opp-efed\national-data\WeatherFileGrid
+* **NHD Plus** - P:\GIS_Data\NHDPlus2\NHDPlusV2
+
 ## Walkthrough
 
 1. Get all required input datasets (weather files, weather file grid, NHD Plus) and make sure paths in paths.py
