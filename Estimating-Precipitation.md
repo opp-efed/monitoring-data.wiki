@@ -2,10 +2,16 @@
 
 The precipitation estimation tool (opp-efed/monitoring-data/precip) overlays the watersheds corresponding to a series of points with precipitation data, and applies a "time-of-travel" routine at a daily timestep to simulate the dispersal of precipitation through the watershed.
 
+## Requirements
+
+* Python 3
+* Numpy and Pandas packages for Python
+* ArcGIS 10 or higher
+
 ## Walkthrough
 
 1. Get all required input datasets (weather files, weather file grid, NHD Plus) and make sure paths in paths.py
-point to these files
+point to these files. These datasets can be found at P:\GIS_Data\opp-efed\monitoring-data
 
 2. Create a shapefile from your lat/longs
 
